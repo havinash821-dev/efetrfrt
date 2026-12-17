@@ -1,0 +1,6 @@
+{
+  "name": "Student Performance Analysis System",
+  "description": "Comprehensive educational analytics platform with Admin and Student dashboards for marks, attendance, assignments, performance charts, and PDF/Excel reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
